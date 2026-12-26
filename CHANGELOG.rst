@@ -2,8 +2,8 @@
 Changelog for package libcaer_driver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.5.8 (2026-12-26)
+------------------
 * fix wrong y coordinate in libcaer_cmp encoder
 * Contributors: Bernd Pfrommer, Emil Jonas Goldbach
 
