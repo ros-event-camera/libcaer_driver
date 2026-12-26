@@ -143,8 +143,8 @@ size_t convert_polarity_packet_compressed(
     if (y_high != currentYHigh) {
       flush_state(&events, &currentMask, currentY, currentYHigh, currentPolarity);
       currentYHigh = y_high;
-      currentY = y;  // for easier access in case of sparse event
     }
+    currentY = y;  // for easier access in case of sparse event
     // mark the current bit in the mask
     currentMask.set(y_low, 1);
   }
