@@ -2,6 +2,11 @@
 Changelog for package libcaer_driver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* fix use after free in polarityPacketCallback
+* Contributors: Bernd Pfrommer, Emil Jonas Goldbach
+
 1.5.8 (2026-12-26)
 ------------------
 * fix wrong y coordinate in libcaer_cmp encoder
