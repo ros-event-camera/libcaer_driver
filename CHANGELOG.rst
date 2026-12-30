@@ -2,8 +2,8 @@
 Changelog for package libcaer_driver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.5.9 (2026-12-30)
+------------------
 * fix use after free in polarityPacketCallback
 * Contributors: Bernd Pfrommer, Emil Jonas Goldbach
 
